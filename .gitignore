@@ -1,0 +1,5 @@
+/statimg
+*.o
+a.out
+.DS_Store
+.vscode/
